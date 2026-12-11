@@ -1,0 +1,146 @@
+[
+  {
+    "id": "case-001",
+    "exposure": 63325,
+    "signal": 0.483,
+    "urgency": 3
+  },
+  {
+    "id": "case-002",
+    "exposure": 5345,
+    "signal": 0.643,
+    "urgency": 8
+  },
+  {
+    "id": "case-003",
+    "exposure": 26973,
+    "signal": 0.319,
+    "urgency": 8
+  },
+  {
+    "id": "case-004",
+    "exposure": 29857,
+    "signal": 0.552,
+    "urgency": 3
+  },
+  {
+    "id": "case-005",
+    "exposure": 41271,
+    "signal": 0.561,
+    "urgency": 1
+  },
+  {
+    "id": "case-006",
+    "exposure": 48516,
+    "signal": 0.186,
+    "urgency": 8
+  },
+  {
+    "id": "case-007",
+    "exposure": 65498,
+    "signal": 0.923,
+    "urgency": 2
+  },
+  {
+    "id": "case-008",
+    "exposure": 15777,
+    "signal": 0.589,
+    "urgency": 1
+  },
+  {
+    "id": "case-009",
+    "exposure": 53755,
+    "signal": 0.764,
+    "urgency": 1
+  },
+  {
+    "id": "case-010",
+    "exposure": 71769,
+    "signal": 0.314,
+    "urgency": 4
+  },
+  {
+    "id": "case-011",
+    "exposure": 47373,
+    "signal": 0.485,
+    "urgency": 9
+  },
+  {
+    "id": "case-012",
+    "exposure": 67331,
+    "signal": 0.863,
+    "urgency": 6
+  },
+  {
+    "id": "case-013",
+    "exposure": 32526,
+    "signal": 0.226,
+    "urgency": 1
+  },
+  {
+    "id": "case-014",
+    "exposure": 2070,
+    "signal": 0.884,
+    "urgency": 6
+  },
+  {
+    "id": "case-015",
+    "exposure": 48020,
+    "signal": 0.229,
+    "urgency": 4
+  },
+  {
+    "id": "case-016",
+    "exposure": 8824,
+    "signal": 0.198,
+    "urgency": 8
+  },
+  {
+    "id": "case-017",
+    "exposure": 69898,
+    "signal": 0.325,
+    "urgency": 9
+  },
+  {
+    "id": "case-018",
+    "exposure": 7188,
+    "signal": 0.629,
+    "urgency": 2
+  },
+  {
+    "id": "case-019",
+    "exposure": 88880,
+    "signal": 0.869,
+    "urgency": 3
+  },
+  {
+    "id": "case-020",
+    "exposure": 14665,
+    "signal": 0.537,
+    "urgency": 1
+  },
+  {
+    "id": "case-021",
+    "exposure": 10299,
+    "signal": 0.768,
+    "urgency": 8
+  },
+  {
+    "id": "case-022",
+    "exposure": 81352,
+    "signal": 0.889,
+    "urgency": 4
+  },
+  {
+    "id": "case-023",
+    "exposure": 50290,
+    "signal": 0.166,
+    "urgency": 7
+  },
+  {
+    "id": "case-024",
+    "exposure": 55101,
+    "signal": 0.22,
+    "urgency": 3
+  }
+]
